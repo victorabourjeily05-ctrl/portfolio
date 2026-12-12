@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#304baa">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Lifto cyber risk assessment results and controls validation by Victor Abou Rjeily.">
+  <title>Lifto assessment evidence | Victor Abou Rjeily</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="index.html#home" aria-label="Victor Abou Rjeily, home">V<span class="wordmark-dot">.</span>AR</a>
+      <a class="text-link return-link" href="index.html#lifto">Back to portfolio</a>
+    </div>
+  </header>
+  <main id="main" class="section container evidence-page">
+    <div class="section-heading">
+      <p class="section-index">Cyber risk &amp; governance · September 2026</p>
+      <h1>Lifto assessment evidence</h1>
+      <p class="section-intro">An aggregate summary of the validated 14-risk register and executive assessment for the deployed Lifto web application.</p>
+    </div>
+    <section aria-labelledby="risk-heading">
+      <h2 id="risk-heading">Risk register results</h2>
+      <p>I scored each risk by likelihood and impact. The mean was 9.5/25 at the initial review, 7.8/25 after remediation, and 6.9/25 after validation.</p>
+      <table class="evidence-table">
+        <caption>Risk ratings before and after validation</caption>
+        <thead><tr><th scope="col">Rating</th><th scope="col">Initial review</th><th scope="col">After validation</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">High</th><td>7</td><td>4</td></tr>
+          <tr><th scope="row">Medium</th><td>7</td><td>6</td></tr>
+          <tr><th scope="row">Low</th><td>0</td><td>4</td></tr>
+        </tbody>
+        <tfoot><tr><th scope="row">Total</th><td>14</td><td>14</td></tr></tfoot>
+      </table>
+    </section>
+    <section aria-labelledby="control-heading">
+      <h2 id="control-heading">Controls I verified</h2>
+      <dl class="verification-list">
+        <div><dt>Protect</dt><dd>The privileged sign-in flow accepted valid multi-factor authentication and rejected an invalid code. Automated checks ran on dependency changes.</dd></div>
+        <div><dt>Detect and respond</dt><dd>Authentication failures generated audit events, and the alert workflow delivered a notification during validation.</dd></div>
+        <div><dt>Recover</dt><dd>A backup restored in an isolated environment, and the restored application passed its health check.</dd></div>
+      </dl>
+      <p class="technical-note">Four high risks remained after validation. The portfolio figures summarize the September 2026 assessment.</p>
+    </section>
+  </main>
+</body>
+</html>
